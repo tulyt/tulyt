@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" fill="none">
+  <defs>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5f5f7"/>
+      <stop offset="55%" stop-color="#2997ff"/>
+      <stop offset="100%" stop-color="#bf5af2"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2997ff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#2997ff"/>
+      <stop offset="65%" stop-color="#bf5af2"/>
+      <stop offset="100%" stop-color="#64d2ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#64d2ff"/>
+      <stop offset="45%" stop-color="#2997ff"/>
+      <stop offset="100%" stop-color="#bf5af2"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2997ff" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#2997ff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bf5af2" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#ff375f" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="300" rx="24"/>
+    </clipPath>
+    <style>
+      .name { font: 700 62px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: url(#nameGrad); letter-spacing: -2px; }
+      .sub  { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; fill: #86868b; }
+      .mono { font: 500 12.5px "JetBrains Mono", Consolas, ui-monospace, monospace; fill: #f5f5f7; }
+      .muted { font: 400 12px "JetBrains Mono", Consolas, ui-monospace, monospace; fill: #86868b; }
+
+      .a1 { animation: floatA 10s ease-in-out infinite; }
+      .a2 { animation: floatB 12s ease-in-out infinite; }
+      @keyframes floatA {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50%      { transform: translate(70px, -16px) scale(1.12); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50%      { transform: translate(-65px, 18px) scale(1.1); }
+      }
+
+      .pulse { animation: dotPulse 2.4s ease-in-out infinite; }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0.35; }
+      }
+
+      .bar { transform-box: fill-box; transform-origin: center bottom; animation: eq 3.4s ease-in-out infinite; }
+      .b1 { animation-delay: 0.00s; } .b2 { animation-delay: 0.16s; } .b3 { animation-delay: 0.32s; }
+      .b4 { animation-delay: 0.48s; } .b5 { animation-delay: 0.64s; } .b6 { animation-delay: 0.80s; }
+      .b7 { animation-delay: 0.96s; } .b8 { animation-delay: 1.12s; } .b9 { animation-delay: 1.28s; }
+      .b10 { animation-delay: 1.44s; } .b11 { animation-delay: 1.60s; } .b12 { animation-delay: 1.76s; }
+      .b13 { animation-delay: 1.92s; } .b14 { animation-delay: 2.08s; } .b15 { animation-delay: 2.24s; }
+      @keyframes eq {
+        0%, 100% { transform: scaleY(0.76); }
+        50%      { transform: scaleY(1.16); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .a1, .a2, .pulse, .bar { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="#09090b"/>
+    <ellipse class="a1" cx="320" cy="150" rx="420" ry="200" fill="url(#glow1)"/>
+    <ellipse class="a2" cx="880" cy="160" rx="420" ry="200" fill="url(#glow2)"/>
+    <rect x="1" y="1" width="1198" height="298" rx="23" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+
+    <!-- Left info -->
+    <g transform="translate(64, 52)">
+      <rect x="0" y="0" width="236" height="30" rx="15" fill="#161617" stroke="#ffffff" stroke-opacity="0.12"/>
+      <circle class="pulse" cx="18" cy="15" r="4.5" fill="#30d158"/>
+      <text x="32" y="19.5" class="mono">Building native tools</text>
+
+      <text x="0" y="114" class="name">tulyt</text>
+      <text x="0" y="152" class="sub">Rust · Windows Desktop · Audio DSP · Creative UI</text>
+      <text x="0" y="186" class="muted">Creator of BassBoost Studio  •  44 audio modes  •  100% offline</text>
+    </g>
+
+    <!-- Right minimal acoustic card -->
+    <g transform="translate(760, 48)">
+      <rect x="0" y="0" width="376" height="204" rx="22" fill="#161617" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.10"/>
+      <circle cx="24" cy="24" r="4.5" fill="#ff5f56"/>
+      <circle cx="40" cy="24" r="4.5" fill="#ffbd2e"/>
+      <circle cx="56" cy="24" r="4.5" fill="#27c93f"/>
+      <text x="74" y="28" class="muted">~/tulyt/audio-dsp</text>
+
+      <g transform="translate(38, 58)">
+        <rect class="bar b1"  x="0"   y="82" width="12" height="26" rx="6" fill="url(#barGrad)"/>
+        <rect class="bar b2"  x="20"  y="62" width="12" height="46" rx="6" fill="url(#barGrad)"/>
+        <rect class="bar b3"  x="40"  y="38" width="12" height="70" rx="6" fill="url(#barGrad)"/>
+        <rect class="bar b4"  x="60"  y="16" width="12" height="92" rx="6" fill="url(#barGrad)"/>
+        <rect class="bar b5"  x="80"  y="6"  width="12" height="102" rx="6" fill="url(#barGrad)"/>
+        <rect class="bar b6"  x="100" y="22" width="12" height="86" rx="6" fill="url(#barGrad)"/>
+        <rect class="bar b7"  x="120" y="44" width="12" height="64" rx="6" fill="url(#barGrad)"/>
+        <rect class="bar b8"  x="140" y="54" width="12" height="54" rx="6" fill="#ffffff" fill-opacity="0.38"/>
+        <rect class="bar b9"  x="160" y="34" width="12" height="74" rx="6" fill="#ffffff" fill-opacity="0.48"/>
+        <rect class="bar b10" x="180" y="24" width="12" height="84" rx="6" fill="#ffffff" fill-opacity="0.54"/>
+        <rect class="bar b11" x="200" y="46" width="12" height="62" rx="6" fill="#ffffff" fill-opacity="0.40"/>
+        <rect class="bar b12" x="220" y="62" width="12" height="46" rx="6" fill="#ffffff" fill-opacity="0.32"/>
+        <rect class="bar b13" x="240" y="70" width="12" height="38" rx="6" fill="#ffffff" fill-opacity="0.28"/>
+        <rect class="bar b14" x="260" y="80" width="12" height="28" rx="6" fill="#ffffff" fill-opacity="0.24"/>
+        <rect class="bar b15" x="280" y="88" width="12" height="20" rx="6" fill="#ffffff" fill-opacity="0.20"/>
+      </g>
+
+      <path d="M 24 184 Q 108 168 188 184 T 352 184" stroke="url(#waveGrad)" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+</svg>
