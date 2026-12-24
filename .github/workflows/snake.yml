@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -22,7 +26,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=bf5af2&color_dots=#161b22,#0d419d,#1f6feb,#2997ff,#64d2ff
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=d0bcff&color_dots=#211f26,#3b3355,#6750a4,#a8c7fa,#d0bcff
 
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
