@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.svg?v=md3" alt="tulyt — Material Design 3 · Rust · Audio DSP" width="100%" />
+  <img src="header-md3.svg" alt="tulyt — Material Design 3 · Rust · Audio DSP" width="100%" />
 
   <br /><br />
 
